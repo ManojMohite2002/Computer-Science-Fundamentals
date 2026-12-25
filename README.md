@@ -2,7 +2,13 @@
 
 <div align="center">
 
-**12 modules** &nbsp; / &nbsp; **3 interactive labs** &nbsp; / &nbsp; **2 case studies**
+[![Checks](https://github.com/ManojMohite2002/Computer-Science-Fundamentals/actions/workflows/labs.yml/badge.svg)](https://github.com/ManojMohite2002/Computer-Science-Fundamentals/actions/workflows/labs.yml) &nbsp; **Systems / Testing** &nbsp; · &nbsp; [**Explore the expanded guide →**](GUIDE.md)
+
+</div>
+
+<div align="center">
+
+**21 modules** &nbsp; / &nbsp; **8 interactive experiments** &nbsp; / &nbsp; **2 case studies**
 
 [Run the labs](labs/README.md) · [Test cases](case-studies/quantity/test-cases.csv) · [Interview practice](interview-preparation/README.md) · [Roadmap](ROADMAP.md)
 
@@ -35,6 +41,8 @@ Download and extract the repository, then open **index.html**. No installation o
 | Binary search | Trace the lookup for order 108, then try a missing ID |
 | Boundary testing | Check quantity 10 before and after a one-character fix |
 
+[Explore the nine deep dives](GUIDE.md) and use the fourth panel for round robin, paging, sorting, stacks and queues, and process states.
+
 ## Learning path
 
 ### Machines and data
@@ -62,4 +70,14 @@ Download and extract the repository, then open **index.html**. No installation o
 
 [Lab source](assets/labs.js) · [Browser checks](tests/labs.spec.js) · [Glossary](resources/glossary.md) · [Contribution guide](CONTRIBUTING.md)
 
-These are original teaching examples with fictional data. The order system is a design exercise. The three interactive experiments run locally.
+These are original teaching examples with fictional data. The order system is a design exercise. The eight interactive experiments run locally.
+
+## Learning library
+
+[Java Learning](https://github.com/ManojMohite2002/Java-Learning) · [Spring Framework Learning](https://github.com/ManojMohite2002/Spring-Framework-Learning) · [Web Development Learning](https://github.com/ManojMohite2002/Web-Development-Learning) · [JavaScript Mini Projects](https://github.com/ManojMohite2002/JavaScript-Mini-Projects) · [SQL Learning](https://github.com/ManojMohite2002/SQL-Learning)
+
+[Manoj Mohite](https://github.com/ManojMohite2002) · [NetSuite field notes](https://github.com/ManojMohite2002/NetSuite-Learning)
+
+### Credits and reuse
+
+This collection contains AI-assisted teaching examples and exercises. It uses fictional scenarios. The [MIT License](LICENSE-CODE.txt) applies to original source code, tests and scripts only. Standalone lessons, prose, datasets and artwork are excluded. Dependencies retain their own licenses.

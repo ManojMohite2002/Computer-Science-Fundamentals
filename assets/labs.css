@@ -17,3 +17,5 @@ button{background:#6eeaf0;color:#071722;font-weight:bold;cursor:pointer}
 #ids b,.timeline b{padding:.55rem;background:#22465a;border-radius:6px}
 #ids .seen,.timeline b:nth-child(odd){background:#71e8d8;color:#072332}
 .timeline b{flex:1 1 5rem;font-size:14px}
+
+#frame{min-height:6rem;padding:1rem;border-left:4px solid #69e1ef;background:#071722;margin-bottom:1rem}button:disabled{opacity:.55}

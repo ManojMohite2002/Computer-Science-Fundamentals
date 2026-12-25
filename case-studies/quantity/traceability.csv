@@ -1,0 +1,4 @@
+Requirement,Case,Original,Fixed,Defect
+Minimum one,Q1 and Q2,Pass,Pass,None
+Maximum ten,Q5 and Q6,Fail at ten,Pass,QTY-01
+Whole units only,Q7,Pass,Pass,None

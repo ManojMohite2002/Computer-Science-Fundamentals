@@ -39,7 +39,11 @@
 <button>Check</button></form>
 <div class="trace" aria-live="polite"></div>
 </section>
-</main>
+<section id="models"><small>04 / SIMULATIONS</small><h2>Inspect one step at a time</h2>
+<label>Model<select id="model"><option>Round robin</option><option>FIFO paging</option><option>Insertion sort</option><option>Stack and queue</option><option>Process lifecycle</option></select></label>
+<p id="context"></p><div class="trace" id="frame" aria-live="polite"></div>
+<button id="back">Back</button> <button id="next">Next step</button> <button id="reset">Reset</button>
+</section></main>
 <script src="assets/labs.js"></script>
-</body>
+<script src="assets/models.js"></script></body>
 </html>

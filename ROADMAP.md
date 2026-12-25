@@ -17,11 +17,8 @@
 - [x] [System design](modules/11-system-design/README.md)
 - [x] [Version control](modules/12-version-control/README.md)
 
-## Planned
+## Advanced material
 
-- [ ] Round-robin scheduling and context switches
-- [ ] Page replacement simulator
-- [ ] Deadlock and resource ordering
-- [ ] Normalization workshop
-- [ ] SDLC comparison with a release checklist
-- [ ] Accessibility and compatibility test plans
+[Additional lessons and simulations](GUIDE.md)
+
+Next · Extend the browser checks to Firefox and WebKit.

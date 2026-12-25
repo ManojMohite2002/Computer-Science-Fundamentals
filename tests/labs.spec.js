@@ -43,3 +43,13 @@ for (const width of [360,1280]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   });
 }
+
+for (const [index,end] of ['pending none','faults 5','2 · 4 · 6 · 8','Queue [C]','Terminated'].entries()) {
+  test('Walkthrough '+index, async ({page}) => {
+    await page.locator('#model').selectOption({index});
+    for (let i=0;i<12 && await page.locator('#next').isEnabled();i++) await page.locator('#next').click();
+    await expect(page.locator('#frame')).toContainText(end);
+    await page.locator('#reset').click();
+    await expect(page.locator('#back')).toBeDisabled();
+  });
+}
