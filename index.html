@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Computer Science Labs · Manoj Mohite</title>
+<link rel="stylesheet" href="assets/labs.css">
+</head>
+<body>
+<main>
+<header>MM &nbsp; / &nbsp; COMPUTER SCIENCE</header>
+<h1>Trace the system<span>.</span></h1>
+<p>Change one input. Predict the result. Check the trace.</p>
+<nav><a href="#cpu">01 Scheduling</a><a href="#search">02 Search</a><a href="#testing">03 Testing</a></nav>
+<section id="cpu">
+<small>01 / OPERATING SYSTEMS</small>
+<h2>Which job waits longest?</h2>
+<p>All jobs arrive at time zero. Enter up to eight durations in milliseconds, each from 1 to 99. A job runs to completion once started.</p>
+<form><label>Job durations<input value="8, 4, 2" required maxlength="40"></label>
+<label>Policy<select><option>First come, first served</option><option>Shortest job first</option></select></label>
+<button>Schedule</button></form>
+<div class="trace" aria-live="polite"></div>
+</section>
+<section id="search">
+<small>02 / ALGORITHMS</small>
+<h2>Find an order ID</h2>
+<p>Binary search on a sorted list. The highlighted cells show the positions examined.</p>
+<div id="ids"></div>
+<form><label>Order ID<input type="number" required min="1" max="999" value="108"></label>
+<button>Search</button></form>
+<div class="trace" aria-live="polite"></div>
+</section>
+<section id="testing">
+<small>03 / SOFTWARE TESTING</small>
+<h2>Catch a boundary defect</h2>
+<p>The order form accepts whole quantities from 1 through 10. Compare the requirement with two implementations.</p>
+<form><label>Quantity<input type="number" required step="any" value="10"></label>
+<label>Implementation<select><option>Original · q &lt; 10</option><option>Fixed · q ≤ 10</option></select></label>
+<button>Check</button></form>
+<div class="trace" aria-live="polite"></div>
+</section>
+</main>
+<script src="assets/labs.js"></script>
+</body>
+</html>

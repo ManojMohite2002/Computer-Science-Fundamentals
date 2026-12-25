@@ -1,0 +1,9 @@
+ID,Quantity,Expected,Original,Fixed
+Q1,0,reject,reject,reject
+Q2,1,accept,accept,accept
+Q3,2,accept,accept,accept
+Q4,5,accept,accept,accept
+Q5,9,accept,accept,accept
+Q6,10,accept,reject,accept
+Q7,11,reject,reject,reject
+Q8,1.5,reject,reject,reject

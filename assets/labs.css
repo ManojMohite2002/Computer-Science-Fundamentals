@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 95% 0%,#103f50,transparent 46%),#071722;color:#eefaff;font:17px/1.55 system-ui,sans-serif;margin:0}
+main{width:min(920px,92%);margin:3rem auto}
+header,small,span,a{color:#69e1ef}
+header,small{font:bold 14px monospace;letter-spacing:.1em}
+h1{font-size:clamp(2.4rem,7vw,5rem);letter-spacing:-.06em;margin:.6em 0 0;line-height:1}
+h2{line-height:1.2;margin:.6rem 0}
+p{color:#b8d3e0}
+nav,form,#ids,.timeline{display:flex;align-items:end;gap:.7rem;flex-wrap:wrap}
+section{margin:2rem 0;padding:clamp(1rem,4vw,2.4rem);background:#0d2433;border:1px solid #265267;border-radius:18px}
+label{display:grid;gap:.3rem;font-weight:600;min-width:0}
+input,select,button{padding:.75rem;border-radius:9px;background:#061924;color:inherit;border:1px solid #426981;font:inherit;min-width:0;max-width:100%}
+button{background:#6eeaf0;color:#071722;font-weight:bold;cursor:pointer}
+:focus-visible{outline:3px solid #fed47d;outline-offset:3px}
+.trace{margin-top:1.5rem;font-family:monospace;overflow-wrap:anywhere}
+#ids{margin-bottom:1rem}
+#ids b,.timeline b{padding:.55rem;background:#22465a;border-radius:6px}
+#ids .seen,.timeline b:nth-child(odd){background:#71e8d8;color:#072332}
+.timeline b{flex:1 1 5rem;font-size:14px}
