@@ -39,7 +39,7 @@ for (const [q,result] of [[0,'reject'],[1,'accept'],[1.5,'reject'],[9,'accept'],
 for (const width of [360,1280]) {
   test('Viewport ' + width, async ({page}) => {
     await page.setViewportSize({width,height:800});
-    await expect(page.locator('section')).toHaveCount(3);
+    await expect(page.locator('section')).toHaveCount(4);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   });
 }
